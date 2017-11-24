@@ -8,6 +8,11 @@
 
 ## Imgur Example, Posting Images
 ```cpp
+#include <iostream>
+#include <curl/curl.h>
+#include "request.hpp"
+#include "webhandler.h"
+
 int main()
 {
 	Webhandler w;
@@ -29,10 +34,11 @@ int main()
 	r2.addForm("image", imageURL_2);
 	r2.addForm("description","Racoon!");
 
-
+	//We can also do multiple consecutive posts
 	w.post(r1);
 	w.post(r2);
 
+	//And read the status later
 	std::cout << r1.getBuffer() << std::endl;
 	std::cout << r2.getBuffer() << std::endl;
 
