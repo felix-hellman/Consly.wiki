@@ -24,12 +24,11 @@ g++ -std=c++14 yourcode.cpp -o yourapp -lwebcurl -lcurl
 ### Imgur Example, Posting Images
 ```cpp
 #include <iostream>
-#include <curl/curl.h>
-#include <webhandler.h>
+#include <webcurl>
 
 int main()
 {
-	Webhandler w;
+	WebCurl w;
 	Request r1,r2;
 
 	std::string auth = "authorization: Bearer " + accesstoken; //This is your api accesstoken
