@@ -1,17 +1,31 @@
 # WebCurl Wiki
-
+Webcurl is a wrapper library designed to simplify communication with your C++ code and whatever web-api you would like to use in your application.
 ## Building and Linking
+### Installation
+
+Installation example for Ubuntu 17.10
+Install build-essential substitute for your build, e.g. base-devel for arch.
+Also install libcurl and python, where libcurl is a dependancy and python is used to generate testcases.
+```bash
+git clone https://github.com/felix-hellman/WebCurl
+sudo apt install build-essential libcurl4-gnutls-dev python
+make ; sudo make install
+```
+### Linking with your code
+Example of linking
+```bash
+g++ -std=c++14 yourcode.cpp -o yourapp -lwebcurl -lcurl
+```
 
 ## How to use
 
-## Twitter Example
+### Twitter Example
 
-## Imgur Example, Posting Images
+### Imgur Example, Posting Images
 ```cpp
 #include <iostream>
 #include <curl/curl.h>
-#include "request.hpp"
-#include "webhandler.h"
+#include <webhandler.h>
 
 int main()
 {
