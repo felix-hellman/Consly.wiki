@@ -1,5 +1,5 @@
-# WebCurl Wiki
-Webcurl is a wrapper library designed to simplify communication with your C++ code and whatever web-api you would like to use in your application.
+# Consly Wiki
+Consly is a wrapper library designed to simplify communication with your C++ code and whatever web-api you would like to use in your application.
 ## Building and Linking
 ### Installation
 
